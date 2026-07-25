@@ -8,6 +8,7 @@ import { Timeline } from './components/Timeline'
 import { Testimonials } from './components/Testimonials'
 import { Pricing } from './components/Pricing'
 import { FAQ } from './components/FAQ'
+import { Contact } from './components/Contact'
 import { CTA, Footer } from './components/CTAFooter'
 
 export default function App() {
@@ -24,6 +25,7 @@ export default function App() {
       <Testimonials />
       <Pricing />
       <FAQ />
+      <Contact />
       <CTA />
       <Footer />
     </div>
